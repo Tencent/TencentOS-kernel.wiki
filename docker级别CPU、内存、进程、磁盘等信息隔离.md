@@ -10,7 +10,7 @@ tkernel基于内核实现了类lxcfs的有关cpu、内存统计、进程、磁�
 ### 使用方式
 #### 系统级开关
 ```
-sysctl -w kernle.stats_isolated=0|1
+sysctl -w kernel.stats_isolated=0|1
 ```
 该开关可读可写，且只有系统级开关开启的情况下，才能启用信息隔离。默认是关闭，
           
