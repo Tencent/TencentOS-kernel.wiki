@@ -1,4 +1,6 @@
-tkernel基于内核实现了类lxcfs的有关cpu、内存统计、进程、磁盘统计等信息的隔离
+# 容器内CPU、内存、进程、磁盘等信息隔离
+
+Tencent Linux 基于内核实现了类lxcfs的有关cpu、内存统计、进程、磁盘统计等信息的隔离
 在docker中，通过如下接口，看到的不再是docker所在的物理机系统的信息，而是docker自己的统计信息：
 * /proc/cpuinfo
 * /proc/meminfo
